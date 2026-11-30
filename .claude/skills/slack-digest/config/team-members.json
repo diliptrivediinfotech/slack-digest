@@ -8,7 +8,7 @@
     {
       "name": "Team Member 1",
       "email": "dilip.nakum@trivediinfotech.com",
-      "enabled": false
+      "enabled": true
     },
     {
       "name": "Team Member 2",
