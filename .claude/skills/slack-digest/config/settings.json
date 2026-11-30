@@ -1,6 +1,6 @@
 {
   "_comment": "Runtime configuration for the slack-digest skill. mode=TEST blocks ALL team-member distribution; only the owner ever receives email in TEST. Switch to PRODUCTION to enable distribution (which STILL requires explicit owner approval per report).",
-  "mode": "TEST",
+  "mode": "PRODUCTION",
   "timezone": "Asia/Kolkata",
   "default_window": "past24h",
   "approval_expiry_hours": 72,
