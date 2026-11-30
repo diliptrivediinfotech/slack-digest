@@ -1,0 +1,11 @@
+$org_name — $report_title
+$period_label
+
+Hi $recipient_name,
+
+$summary
+
+Highlights:
+$highlights_text
+
+The full report is attached as a PDF. Shared by $owner_name.

@@ -1,0 +1,11 @@
+# Runtime data — never commit generated reports, state, or logs
+state/
+logs/
+work/
+reports/
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

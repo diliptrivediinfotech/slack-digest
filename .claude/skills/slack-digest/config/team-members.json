@@ -1,0 +1,19 @@
+{
+  "_comment": "Owner receives the review copy and is the ONLY identity allowed to approve/reject. Team members receive the digest ONLY after owner approval AND only when mode=PRODUCTION. Set enabled=true and a real email to activate a recipient. Placeholders (ADD_EMAIL_HERE) and enabled=false recipients are skipped automatically.",
+  "owner": {
+    "name": "Dilip",
+    "email": "dilip.nakum@trivediinfotech.com"
+  },
+  "team_members": [
+    {
+      "name": "Team Member 1",
+      "email": "ADD_EMAIL_HERE",
+      "enabled": false
+    },
+    {
+      "name": "Team Member 2",
+      "email": "ADD_EMAIL_HERE",
+      "enabled": false
+    }
+  ]
+}

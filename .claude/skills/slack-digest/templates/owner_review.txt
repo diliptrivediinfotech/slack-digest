@@ -1,0 +1,25 @@
+$org_name — $report_title
+$period_label | $period_start -> $period_end
+
+Hi $owner_name,
+
+Your Slack digest is attached as a PDF. It has NOT been sent to anyone else and
+will not be distributed until you explicitly approve it.
+
+Mode:              $mode (PENDING APPROVAL)
+Report ID:         $report_id
+Messages analysed: $messages_analysed
+Generated:         $generated_at
+Approval expires:  $expires_at
+
+Key highlights:
+$highlights_text
+
+TO DISTRIBUTE TO YOUR TEAM, APPROVE IT:
+    /slack-digest approve $report_id
+
+TO DISCARD IT:
+    /slack-digest reject $report_id
+
+Approval is accepted only from your owner account via this command. Replying to
+this email does not approve or distribute anything.

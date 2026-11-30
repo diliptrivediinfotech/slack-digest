@@ -1,0 +1,35 @@
+{
+  "_comment": "Runtime configuration for the slack-digest skill. mode=TEST blocks ALL team-member distribution; only the owner ever receives email in TEST. Switch to PRODUCTION to enable distribution (which STILL requires explicit owner approval per report).",
+  "mode": "TEST",
+  "timezone": "Asia/Kolkata",
+  "default_window": "past24h",
+  "approval_expiry_hours": 72,
+  "slack": {
+    "_comment": "Add channel IDs (not names) to read. DMs/private search are off by default because private search needs explicit consent. Find channel IDs with slack_search_channels.",
+    "channels": [
+      {"id": "C0BFE1T4KUK", "name": "#all-loanworks"},
+      {"id": "C0BFH0GJBU5", "name": "#claude-accounts"}
+    ],
+    "dm_user_ids": [],
+    "include_mentions": true,
+    "include_dms": true,
+    "search_private": false,
+    "keywords": [],
+    "exclude_channels": []
+  },
+  "email": {
+    "owner_subject": "Slack Team Digest - {date} - Approval Required",
+    "team_subject": "Slack Team Digest - {date}",
+    "owner_template": "owner_review",
+    "team_template": "team_distribution"
+  },
+  "pdf": {
+    "title": "Slack Team Digest",
+    "org_name": "Trivedi Infotech",
+    "footer_note": "Confidential - internal distribution only"
+  },
+  "retention": {
+    "reports_days": 365,
+    "audit_days": 1095
+  }
+}
